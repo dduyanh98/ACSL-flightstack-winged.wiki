@@ -141,24 +141,9 @@ Create `data/<motor_id>_rpm.xlsx` with `Control Input` and `RPM` columns on the 
 
 ## 6. Generate motor polynomials in MATLAB
 
-1. Put `<motor_id>.xlsx` and `<motor_id>_rpm.xlsx` in `matlab-scripts/motor-thrust-polynomial/data/`. Make sure matching commands occupy the same row on all four thrust sheets.
+1. Put `<motor_id>.xlsx` and `<motor_id>_rpm.xlsx` in `matlab-scripts/motor-thrust-polynomial/data/`. 
 2. In MATLAB, set `matlab-scripts/motor-thrust-polynomial` as the current folder and open `motor_thrust_polynomial.m`.
-3. Set `F` to `<motor_id>` and `parameters.D` to the tested propeller diameter in meters. For the five-point RPM example, set `parameters.order_rps = 3`.
+3. Set `F` to `<motor_id>` and `parameters.D` to the tested propeller diameter in meters. 
 4. Click **Run**. Review the plots and find the result at `output/<motor_id>/<motor_id>_calibration.json`.
 
-## 7. Worked example
-
-The supplied thrust workbook has 80 measurements across four sheets. 
-
-![Corrected thrust for the four sweeps and their mean in grams-equivalent and newtons](images/x2807-four-sweeps.png)
-
-![Measured mean thrust and the seventh-degree fit over the bench command range](images/x2807-forward-fit.png)
-
-![Forward and approximate inverse thrust maps for the four aligned runs](images/x2807-forward-inverse.png)
-
-
-
-![Angular speed plot using the five V2808 reference values](images/v2808-reference-speed.png)
-
-![Torque estimate derived by the script using the reference speed data and a 7-inch diameter assumption](images/reference-derived-torque.png)
 
