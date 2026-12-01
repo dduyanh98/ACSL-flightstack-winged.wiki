@@ -16,7 +16,7 @@ Use the ACSL thrust stand to measure static thrust as a function of the normaliz
 | Holybro PM07 v2.4 and Holybro PWM breakout | Distributes battery power |
 | 6S battery, ESC, motor, and propeller | Driving the motors. |
 | A monitor, keyboard, and mouse | Interface with the ODROID. |
-| MATLAB and Excel | Data Processes |
+| MATLAB and Excel | Record measurements in Excel, then process them with the [motor thrust polynomial MATLAB scripts](https://github.com/andrealaffly/acsl-chrono-simulator/tree/main/matlab-scripts/motor-thrust-polynomial). |
 
 ![ACSL lever-arm stand with the scale on the left and pivot frame near the center](images/stand-overview.jpg)
 
